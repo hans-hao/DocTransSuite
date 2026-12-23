@@ -25,8 +25,10 @@
 
 ### 📥 下载
 
-- **软件安装包（离线一键安装）**：[点击下载 DocTransSuite_Offline.zip]( https://pan.baidu.com/s/1xYcu9-yQ5roTyyUHrHZdBQ?pwd=g4mt 提取码: g4mt )
-- **本地模型文件（Hy-MT2-1.8B-Q4_K_M.gguf）**：[点击下载模型](https://pan.baidu.com/s/1nToEW_6ODqqzP46Bna0BhQ?pwd=b7c4 提取码: b7c4 )
+| 文件 | 下载链接 | 提取码 |
+| :--- | :---: | :---: |
+| **软件安装包** `DocTransSuite_Offline.zip` | [点击下载](https://pan.baidu.com/s/1xYcu9-yQ5roTyyUHrHZdBQ?pwd=g4mt) | `g4mt` |
+| **本地模型** `Hy-MT2-1.8B-Q4_K_M.gguf` | [点击下载](https://pan.baidu.com/s/1nToEW_6ODgqzP46Bna0BhQ?pwd=b7c4) | `b7c4` |
 
 ### ✨ 功能特性
 
@@ -136,8 +138,10 @@ DocTransSuite_Offline/
 
 ### 📥 Download
 
-- **Installer Package (Offline One-Click)**: [Download DocTransSuite_Offline.zip](YOUR_INSTALLER_DOWNLOAD_LINK)
-- **Local Model File (Hy-MT2-1.8B-Q4_K_M.gguf)**: [Download Model](YOUR_MODEL_DOWNLOAD_LINK)
+| File | Link | Code |
+| :--- | :---: | :---: |
+| **Installer** `DocTransSuite_Offline.zip` | [Download](https://pan.baidu.com/s/1xYcu9-yQ5roTyyUHrHZdBQ?pwd=g4mt) | `g4mt` |
+| **Local Model** `Hy-MT2-1.8B-Q4_K_M.gguf` | [Download](https://pan.baidu.com/s/1nToEW_6ODgqzP46Bna0BhQ?pwd=b7c4) | `b7c4` |
 
 ### ✨ Features
 
