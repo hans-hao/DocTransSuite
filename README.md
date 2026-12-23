@@ -126,6 +126,10 @@ DocTransSuite_Offline/
 >
 > 未经授权进行商业使用的，作者保留追究相关责任的权利。
 
+### 💬 反馈与支持
+
+如有任何问题、Bug 反馈或安装使用疑问，欢迎直接在本仓库提交 **Issue** 或留言，我会尽快回复。
+
 <p align="right"><a href="#-english">⬇ English Version</a></p>
 
 ---
@@ -238,5 +242,9 @@ This project is for **personal study, research, and non-commercial use only**. *
 - **Commercial licensing**: contact the author for written authorization.
 
 The author reserves the right to pursue liability for unauthorized commercial use.
+
+### 💬 Feedback & Support
+
+If you have any questions, bug reports, or installation issues, please open an **Issue** or leave a comment in this repository. I will reply as soon as possible.
 
 <p align="right"><a href="#-中文说明">⬆ 中文说明</a></p>
